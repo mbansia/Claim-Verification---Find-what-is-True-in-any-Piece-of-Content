@@ -1,0 +1,7 @@
+{
+  "name": "Veritas - AI Fact-Checking & Claim Verification",
+  "description": "Extracts independent claims from documents, images, or URLs and verifies them using credible scientific, medical, and news sources via Gemini AI with Google Search grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
